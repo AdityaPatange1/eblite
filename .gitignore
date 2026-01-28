@@ -1,48 +1,119 @@
-# Prerequisites
-*.d
-
-# Object files
+# -------------------------------------------------
+# Compiled object files
+# -------------------------------------------------
 *.o
-*.ko
 *.obj
+*.lo
+*.slo
+*.ko
 *.elf
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
+# -------------------------------------------------
+# Precompiled headers
+# -------------------------------------------------
 *.gch
 *.pch
 
-# Libraries
-*.lib
+# -------------------------------------------------
+# Static & dynamic libraries
+# -------------------------------------------------
 *.a
+*.lib
 *.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
 *.so
 *.so.*
 *.dylib
+*.dll
 
+# -------------------------------------------------
 # Executables
-*.exe
+# -------------------------------------------------
 *.out
+*.exe
 *.app
+*.i
 *.i*86
 *.x86_64
 *.hex
 
-# Debug files
+# -------------------------------------------------
+# Build directories
+# -------------------------------------------------
+build/
+bin/
+dist/
+out/
+cmake-build-*/
+_debug/
+_release/
+
+# -------------------------------------------------
+# Debugging & profiling
+# -------------------------------------------------
 *.dSYM/
 *.su
 *.idb
 *.pdb
+*.gcda
+*.gcno
+*.gcov
+*.dwo
+gmon.out
 
-# Kernel Module Compile Results
+# -------------------------------------------------
+# Dependency files
+# -------------------------------------------------
+*.d
+
+# -------------------------------------------------
+# Linker output
+# -------------------------------------------------
+*.ilk
+*.map
+*.exp
+
+# -------------------------------------------------
+# Editor & IDE files
+# -------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# -------------------------------------------------
+# OS generated files
+# -------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------------------------
+# CMake
+# -------------------------------------------------
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# -------------------------------------------------
+# Autotools
+# -------------------------------------------------
+autom4te.cache/
+aclocal.m4
+config.log
+config.status
+configure
+depcomp
+install-sh
+missing
+stamp-h1
+
+# -------------------------------------------------
+# Kernel module compile results
+# -------------------------------------------------
 *.mod*
 *.cmd
 .tmp_versions/
@@ -51,5 +122,7 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
-# debug information files
-*.dwo
+# -------------------------------------------------
+# Logs
+# -------------------------------------------------
+*.log
